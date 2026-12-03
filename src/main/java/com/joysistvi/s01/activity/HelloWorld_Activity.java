@@ -1,6 +1,6 @@
-package com.joysistvi.s02.discussion; // package
+package com.joysistvi.s01.activity; // package
 
-public class SampleCode { // class
+public class HelloWorld_Activity { // class
 
     public static void main(String[] args) { // main method
         System.out.println("Hello World");
