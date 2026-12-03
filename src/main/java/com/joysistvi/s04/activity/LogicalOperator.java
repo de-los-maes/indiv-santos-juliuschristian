@@ -9,6 +9,6 @@ public class LogicalOperator {
         int num = 50;
         int num2 = 100;
 
-        System.out.println(x < y && num >num2);
+        System.out.println(x < y && num > num2);
     }
 }
