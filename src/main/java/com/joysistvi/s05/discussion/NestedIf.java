@@ -1,10 +1,17 @@
 package com.joysistvi.s05.discussion;
 
+import java.util.Scanner;
+
 public class NestedIf {
 
     public static void main(String[] args) {
         // Program that identifies the equivalent remarks of a grade
-        int grade = -75;
+
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.print("Enter Student's Grade : ");
+
+        int grade = scanner.nextInt();
 
         String remark = "";
 
