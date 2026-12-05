@@ -27,6 +27,13 @@ public class AgeCategorizer_Activity {
         } else {
             cat = ("Baby");
         }
+
+        boolean hasSeniorId = true;
+
+        if (hasSeniorId){
+
+        }
+
         System.out.println("=========================================");
         System.out.println("\t\tAGE CATEGORIZER ACTIVITY\t");
         System.out.println("=========================================");
