@@ -8,11 +8,12 @@ public class MultiplicationTableScanner_Activity {
 
         Scanner scanner = new Scanner(System.in);
 
-        System.out.print("Multiplication Table of ");
+        System.out.print("Select a Multiplication Table: ");
         int userInput = scanner.nextInt();
 
         for (int numbers = userInput; numbers <= userInput; numbers++) {
             //Users input will be used as numbers for equation
+            System.out.println("Multiplication Table of " + userInput);
 
             for (int multiplier = 1; multiplier <= 10; multiplier++) {
                 //Then it will be multiplied to the range of the multiplier
