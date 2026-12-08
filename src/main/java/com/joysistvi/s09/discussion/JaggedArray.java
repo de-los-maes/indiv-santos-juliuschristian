@@ -1,7 +1,8 @@
-package com.joysistvi.s09.discussion;
+package com.joysistvi.s09.dicussion;
 
 import java.util.Scanner;
 
+// A jagged array (also called a ragged array or irregular array) is an array of arrays where each inner array ("row") can have a different length.
 public class JaggedArray {
 
     public static void main(String[] args) {
