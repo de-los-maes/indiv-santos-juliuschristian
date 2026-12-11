@@ -56,5 +56,23 @@ public class VariableScope {
         Runtime Exception
      */
 
+    String fName;
+    void a(){}
+    static void b(){}
 
+    void c(){
+        a();
+        System.out.println(fName);
+    }
+
+
+    void casting(){
+        //upcasting
+        int x = 10;
+
+        double y = x;
+        System.out.println(y);
+
+
+    }
 }
