@@ -4,15 +4,16 @@ public class UserAccount {
 
     private String firstName;
     private String middleName;
-    private String lastname;
+    private String lastName;
     private String address;
     private String email;
     private String password;
 
-    public UserAccount(String firstName, String middleName, String lastname, String address, String email, String password) {
+    public UserAccount(String firstName, String middleName, String lastName,
+                       String address, String email, String password) {
         setFirstName(firstName);
         setMiddleName(middleName);
-        setLastname(lastname);
+        setLastName(lastName);
         setAddress(address);
         setEmail(email);
         setPassword(password);
@@ -34,12 +35,12 @@ public class UserAccount {
         this.middleName = middleName;
     }
 
-    public String getLastname() {
-        return lastname;
+    public String getLastName() {
+        return lastName;
     }
 
-    public void setLastname(String lastname) {
-        this.lastname = lastname;
+    public void setLastName(String lastName) {
+        this.lastName = lastName;
     }
 
     public String getAddress() {
@@ -77,10 +78,9 @@ public class UserAccount {
     }
 
     @Override
-    public String toString(){
-        return "=== Account Details ===" + "\n"
-                + "Full Name: " + firstName
-                + middleName + lastname + "\n"
+    public String toString() {
+        return "=== Account Details ===\n"
+                + "Full Name: " + firstName + " " + middleName + " " + lastName + "\n"
                 + "Email: " + email + "\n"
                 + "Address: " + address;
     }
