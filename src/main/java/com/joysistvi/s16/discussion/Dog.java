@@ -1,7 +1,7 @@
-package com.joysistvi.s15.discussion;
+package com.joysistvi.s16.discussion;
 
 
-public class Dog extends Animal{
+public class Dog extends Animal {
 
     private String breed;
 

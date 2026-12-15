@@ -1,4 +1,4 @@
-package com.joysistvi.s15.discussion;
+package com.joysistvi.s16.discussion;
 
 public class JumpFunction {
 

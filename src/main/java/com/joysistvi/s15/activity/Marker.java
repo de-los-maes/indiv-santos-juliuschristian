@@ -22,14 +22,17 @@ public class Marker extends Pen {
         System.out.println("Writing boldly with a marker.");
     }
 
+    @Override
     public void refill() {
         System.out.println("Refilling the marker ink.");
     }
 
+    @Override
     public void prepareToWrite() {
         System.out.println("Removing the marker cap.");
     }
 
+    @Override
     public String toString() {
         String isPermanent = permanent ? "Yes" : "No";
         return "Type: Marker\n" + super.toString()

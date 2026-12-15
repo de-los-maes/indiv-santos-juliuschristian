@@ -1,10 +1,10 @@
-package com.joysistvi.s15.discussion;
+package com.joysistvi.s16.discussion;
 
 
 // Child / Sub Class
 // IS-A Relationship
 // tightly coupled / tight coupling
-public class Cat extends Animal{
+public class Cat extends Animal {
 
     private String furColor;
 

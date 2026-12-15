@@ -22,14 +22,17 @@ public class Pencil extends Pen {
         System.out.println("Writing with a pencil.");
     }
 
+    @Override
     public void refill() {
         System.out.println("Replacing the pencil lead.");
     }
 
+    @Override
     public void prepareToWrite() {
         System.out.println("Sharpening the pencil.");
     }
 
+    @Override
     public String toString() {
         return "Type: Pencil\n" + super.toString()
                 + "\n" + "Hardness: " + hardness;

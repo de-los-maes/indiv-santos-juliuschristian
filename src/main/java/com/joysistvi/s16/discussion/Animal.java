@@ -1,4 +1,4 @@
-package com.joysistvi.s15.discussion;
+package com.joysistvi.s16.discussion;
 
 // Parent / Super Class
 public class Animal {

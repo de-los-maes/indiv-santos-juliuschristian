@@ -1,7 +1,5 @@
-package com.joysistvi.s15.discussion;
+package com.joysistvi.s16.discussion;
 
-
-import java.util.Scanner;
 
 public class Main {
 
