@@ -131,7 +131,7 @@ public class Main {
         }
     }
 
-    static void searchAlbums(String keyword) {
+    static void searchAlbum(String keyword) {
         String query = """
                 SELECT albums.id, albums.name, albums.year, artists.name AS artist_name
                 FROM albums
@@ -163,7 +163,7 @@ public class Main {
                 }
             }
         } catch (SQLException e) {
-            System.out.println("Search Albums Error: " + e.getMessage());
+            System.out.println("Search Album Error: " + e.getMessage());
         }
     }
 
@@ -379,7 +379,7 @@ public class Main {
         }
     }
 
-    static void searchSongs(String keyword) {
+    static void searchSong(String keyword) {
         String query = """
                 SELECT songs.id, songs.title, songs.genre, songs.length,
                        songs.is_archived, albums.name AS album_name
@@ -415,7 +415,7 @@ public class Main {
                 }
             }
         } catch (SQLException e) {
-            System.out.println("Search Songs Error: " + e.getMessage());
+            System.out.println("Search Song Error: " + e.getMessage());
         }
     }
 
